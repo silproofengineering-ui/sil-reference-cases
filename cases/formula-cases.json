@@ -1,0 +1,225 @@
+{
+ "version": 1,
+ "mode": "low demand",
+ "cases": [
+  {
+   "id": "BM-01",
+   "title": "1oo1, perfect proof test",
+   "architecture": "1oo1",
+   "inputs": {
+    "lambda_du_per_h": "1E-6",
+    "proof_test_interval_h": 8760
+   },
+   "expected": {
+    "pfd_avg": "4.380E-3",
+    "sil_band": 2,
+    "rrf": 228
+   },
+   "tolerance": "0.001",
+   "source_reference": "Simplified low-demand equations, IEC 61508-6 (Annex B); see docs/formulas.md",
+   "source_type": "hand-calculation"
+  },
+  {
+   "id": "BM-02",
+   "title": "1oo1, proof test interval 4380 h",
+   "architecture": "1oo1",
+   "inputs": {
+    "lambda_du_per_h": "1E-6",
+    "proof_test_interval_h": 4380
+   },
+   "expected": {
+    "pfd_avg": "2.190E-3",
+    "sil_band": 2,
+    "rrf": 457
+   },
+   "tolerance": "0.001",
+   "source_reference": "Simplified low-demand equations, IEC 61508-6 (Annex B); see docs/formulas.md",
+   "source_type": "hand-calculation"
+  },
+  {
+   "id": "BM-03",
+   "title": "1oo1, imperfect proof test (coverage 0.9, mission 131400 h)",
+   "architecture": "1oo1",
+   "inputs": {
+    "lambda_du_per_h": "1E-6",
+    "proof_test_interval_h": 8760,
+    "proof_test_coverage": "0.9",
+    "mission_time_h": 131400
+   },
+   "expected": {
+    "pfd_avg": "1.0512E-2",
+    "sil_band": 1,
+    "rrf": 95
+   },
+   "tolerance": "0.001",
+   "source_reference": "Simplified low-demand equations, IEC 61508-6 (Annex B); see docs/formulas.md",
+   "source_type": "hand-calculation"
+  },
+  {
+   "id": "BM-04",
+   "title": "1oo2, beta 0",
+   "architecture": "1oo2",
+   "inputs": {
+    "lambda_du_per_h": "1E-6",
+    "proof_test_interval_h": 8760,
+    "beta": "0"
+   },
+   "expected": {
+    "pfd_avg": "2.558E-5",
+    "sil_band": 4,
+    "rrf": 39094
+   },
+   "tolerance": "0.001",
+   "source_reference": "Simplified low-demand equations, IEC 61508-6 (Annex B); see docs/formulas.md",
+   "source_type": "hand-calculation"
+  },
+  {
+   "id": "BM-05",
+   "title": "1oo2, beta 0.05",
+   "architecture": "1oo2",
+   "inputs": {
+    "lambda_du_per_h": "1E-6",
+    "proof_test_interval_h": 8760,
+    "beta": "0.05"
+   },
+   "expected": {
+    "pfd_avg": "2.421E-4",
+    "sil_band": 3,
+    "rrf": 4131
+   },
+   "tolerance": "0.001",
+   "source_reference": "Simplified low-demand equations, IEC 61508-6 (Annex B); see docs/formulas.md",
+   "source_type": "hand-calculation"
+  },
+  {
+   "id": "BM-06",
+   "title": "1oo2, beta 0.10",
+   "architecture": "1oo2",
+   "inputs": {
+    "lambda_du_per_h": "1E-6",
+    "proof_test_interval_h": 8760,
+    "beta": "0.10"
+   },
+   "expected": {
+    "pfd_avg": "4.587E-4",
+    "sil_band": 3,
+    "rrf": 2180
+   },
+   "tolerance": "0.001",
+   "source_reference": "Simplified low-demand equations, IEC 61508-6 (Annex B); see docs/formulas.md",
+   "source_type": "hand-calculation"
+  },
+  {
+   "id": "BM-07",
+   "title": "2oo3, beta 0.05",
+   "architecture": "2oo3",
+   "inputs": {
+    "lambda_du_per_h": "1E-6",
+    "proof_test_interval_h": 8760,
+    "beta": "0.05"
+   },
+   "expected": {
+    "pfd_avg": "2.883E-4",
+    "sil_band": 3,
+    "rrf": 3469
+   },
+   "tolerance": "0.001",
+   "source_reference": "Simplified low-demand equations, IEC 61508-6 (Annex B); see docs/formulas.md",
+   "source_type": "hand-calculation"
+  },
+  {
+   "id": "BM-08",
+   "title": "1oo2, beta 0.05, proof test interval 17520 h",
+   "architecture": "1oo2",
+   "inputs": {
+    "lambda_du_per_h": "1E-6",
+    "proof_test_interval_h": 17520,
+    "beta": "0.05"
+   },
+   "expected": {
+    "pfd_avg": "5.303E-4",
+    "sil_band": 3,
+    "rrf": 1886
+   },
+   "tolerance": "0.001",
+   "source_reference": "Simplified low-demand equations, IEC 61508-6 (Annex B); see docs/formulas.md",
+   "source_type": "hand-calculation"
+  },
+  {
+   "id": "BM-09",
+   "title": "1oo1, band edge: PFDavg exactly 1E-2 (SIL 1 lower limit, inclusive)",
+   "architecture": "1oo1",
+   "inputs": {
+    "lambda_du_per_h": "2E-2/8760",
+    "proof_test_interval_h": 8760
+   },
+   "expected": {
+    "pfd_avg": "1.000E-2",
+    "sil_band": 1,
+    "rrf": 100
+   },
+   "tolerance": "0.001",
+   "source_reference": "Simplified low-demand equations, IEC 61508-6 (Annex B); see docs/formulas.md",
+   "source_type": "hand-calculation"
+  },
+  {
+   "id": "BM-10",
+   "title": "1oo1, band edge: PFDavg exactly 1E-3 (SIL 2 lower limit, inclusive)",
+   "architecture": "1oo1",
+   "inputs": {
+    "lambda_du_per_h": "2E-3/8760",
+    "proof_test_interval_h": 8760
+   },
+   "expected": {
+    "pfd_avg": "1.000E-3",
+    "sil_band": 2,
+    "rrf": 1000
+   },
+   "tolerance": "0.001",
+   "source_reference": "Simplified low-demand equations, IEC 61508-6 (Annex B); see docs/formulas.md",
+   "source_type": "hand-calculation"
+  },
+  {
+   "id": "BM-11",
+   "title": "1oo1, band edge: PFDavg exactly 1E-4 (SIL 3 lower limit, inclusive)",
+   "architecture": "1oo1",
+   "inputs": {
+    "lambda_du_per_h": "2E-4/8760",
+    "proof_test_interval_h": 8760
+   },
+   "expected": {
+    "pfd_avg": "1.000E-4",
+    "sil_band": 3,
+    "rrf": 10000
+   },
+   "tolerance": "0.001",
+   "source_reference": "Simplified low-demand equations, IEC 61508-6 (Annex B); see docs/formulas.md",
+   "source_type": "hand-calculation"
+  },
+  {
+   "id": "BM-12",
+   "title": "Series of three subsystems",
+   "architecture": "series",
+   "inputs": {
+    "subsystem_pfd_avg": [
+     "1.879E-4",
+     "2.653E-5",
+     "6.563E-6"
+    ]
+   },
+   "expected": {
+    "pfd_avg": "2.210E-4",
+    "sil_band": 3,
+    "rrf": 4525,
+    "shares_percent": [
+     "85.0",
+     "12.0",
+     "3.0"
+    ]
+   },
+   "tolerance": "0.001",
+   "source_reference": "Simplified low-demand equations, IEC 61508-6 (Annex B); see docs/formulas.md",
+   "source_type": "hand-calculation"
+  }
+ ]
+}

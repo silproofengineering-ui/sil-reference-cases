@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you use these reference cases, please cite them."
+title: "SIL reference cases and a checker"
+type: dataset
+version: 1.0.0
+date-released: 2026-12-10
+license: MIT
+authors:
+  - name: "SILProof"
+url: "https://silproof.com"
+keywords:
+  - functional safety
+  - IEC 61511
+  - IEC 61508
+  - SIL
+  - PFDavg
