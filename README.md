@@ -13,7 +13,26 @@ Open reference cases and a small checker to verify any SIL calculation tool agai
   another tool against. The checker validates their structure and does not recompute them.
 - A tool may legitimately differ from the formula cases if it uses the full model. Check the settings first.
 
-## Run it
+## How many cases, and why not 36?
+
+This repository holds **40 cases**: 28 reference cases and 12 formula cases. There is no official count to match.
+IEC 61508-6 gives equations, not a numbered list of test cases, so every count of "cases" is the publisher's own choice.
+
+SILProof's [validation page](https://silproof.com/validation/) lists **36 benchmark cases**. This repository is built
+from that list, but it is not the same set:
+
+- **28 of the 36 are here** as the reference cases. Of these, 17 cite a clause of the standard as their source
+  (clause numbers only, nothing from the standards is copied) and 11 are hand calculations from closed-form equations.
+  The `source_type` field of each case says which.
+- **5 are left out because they repeat another case.** They solve the same scenario as a case already included, using a
+  second method (a Markov model). The inputs and the reference value are the same, so they add no new check.
+- **3 are left out on purpose.** They are Route 1H cases whose expected values depend on table look-ups. This repository
+  only publishes expected values that anyone can reproduce by hand or from the cited clause, without any vendor tool, so
+  those three are not included.
+- **12 are new here.** The formula cases `BM-01` to `BM-12` are not on the validation page. They are the part of this
+  repository you can recompute exactly with `check/check.py`.
+
+So 28 + 5 + 3 = 36 on the validation page, and 28 + 12 = 40 here.
 
 Python 3.8 or newer, no packages to install:
 
