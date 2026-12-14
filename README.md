@@ -66,6 +66,8 @@ followed by the table of reference cases. Exit code 0 means everything passed, 1
 
 ### Formula cases (recomputed by the checker)
 
+The table shows PFDavg to four significant digits for reading. `cases/formula-cases.json` and `.csv` hold the exact value (ten significant digits where the result does not end).
+
 | Id | Case | Voting | PFDavg | SIL | RRF |
 |---|---|---|---|---|---|
 | BM-01 | 1oo1, perfect proof test | 1oo1 | 4.380E-3 | SIL 2 | 228 |

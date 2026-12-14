@@ -55,5 +55,6 @@ floating point may land a hair below the limit and report the neighbouring, bett
 ## Tolerance
 
 The PFDavg of a formula case is accepted within a relative tolerance of 0.1 % of the expected value. The expected
-values are given to four significant digits, so the tolerance covers that rounding. The SIL band must match exactly and
-the RRF must equal the expected whole number.
+values in the case files are exact (or, where the result does not end, given to ten significant digits), so the tolerance
+is for the rounding and the model of the tool being checked, not for the reference. The README and the worked examples
+show four significant digits for reading. The SIL band must match exactly and the RRF must equal the expected whole number.
